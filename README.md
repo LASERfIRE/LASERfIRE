@@ -18,7 +18,7 @@ Download the latest LASERfIRE LASER Controller zip file from "Releases" in the [
 
 Last updated on 24-Dec-2026.
 
-SHA256: ec16a22e9ad664bee44ac1c9d322db38ac90f9cee51cec36a4990ecee5faec6c
+SHA256: 6b20c04960fad253877e1b9954c1b7ca5962b00b68573720961ebc1f8192eecd
 
 ## Contact
 
