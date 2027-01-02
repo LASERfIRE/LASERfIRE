@@ -16,9 +16,9 @@ LASERfIRE now supports the use of the [Helios](https://bitlasers.com/heliospro-l
 
 Download the latest LASERfIRE LASER Controller zip file from "Releases" in the [repository](https://github.com/LASERfIRE/LASERfIRE) to get started. There's no installer needed - just unzip to your preferred install location.
 
-Last updated on 29-Dec-2026.
+Last updated on 2-Jan-2027.
 
-SHA256: aa9e3b357b7ccd344445654964eb2ad9830ac7975569c0ca4be8a5ced7a14502
+SHA256: 83ed20ad72eb88d1aeb538726528190645b94b33db054e7b22fb8a0afe9673a5
 
 ## Contact
 
